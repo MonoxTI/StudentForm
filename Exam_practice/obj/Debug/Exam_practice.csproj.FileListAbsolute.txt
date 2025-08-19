@@ -1,0 +1,10 @@
+C:\Users\itumo\OneDrive\Desktop\C# Programming\Practice\Exam_practice\Exam_practice\bin\Debug\Exam_practice.exe.config
+C:\Users\itumo\OneDrive\Desktop\C# Programming\Practice\Exam_practice\Exam_practice\bin\Debug\Exam_practice.exe
+C:\Users\itumo\OneDrive\Desktop\C# Programming\Practice\Exam_practice\Exam_practice\bin\Debug\Exam_practice.pdb
+C:\Users\itumo\OneDrive\Desktop\C# Programming\Practice\Exam_practice\Exam_practice\obj\Debug\Exam_practice.csproj.AssemblyReference.cache
+C:\Users\itumo\OneDrive\Desktop\C# Programming\Practice\Exam_practice\Exam_practice\obj\Debug\Exam_practice.Form1.resources
+C:\Users\itumo\OneDrive\Desktop\C# Programming\Practice\Exam_practice\Exam_practice\obj\Debug\Exam_practice.Properties.Resources.resources
+C:\Users\itumo\OneDrive\Desktop\C# Programming\Practice\Exam_practice\Exam_practice\obj\Debug\Exam_practice.csproj.GenerateResource.cache
+C:\Users\itumo\OneDrive\Desktop\C# Programming\Practice\Exam_practice\Exam_practice\obj\Debug\Exam_practice.csproj.CoreCompileInputs.cache
+C:\Users\itumo\OneDrive\Desktop\C# Programming\Practice\Exam_practice\Exam_practice\obj\Debug\Exam_practice.exe
+C:\Users\itumo\OneDrive\Desktop\C# Programming\Practice\Exam_practice\Exam_practice\obj\Debug\Exam_practice.pdb
